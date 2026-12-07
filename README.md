@@ -130,36 +130,32 @@ A city-search weather app showing current temperature, humidity, wind speed and 
 
 </div>
 
+<table>
+<tr>
+<td width="62%" valign="top">
+
 ## 🐍 Contribution Graph
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ankitraj1126p-developer/ankitraj1126p-developer/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution graph">
+<img src="https://raw.githubusercontent.com/ankitraj1126p-developer/ankitraj1126p-developer/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution animation">
 
 </div>
 
----
-
-<table>
-<tr>
-<td width="60%" valign="middle">
+</td>
+<td width="38%" valign="top">
 
 ## 🤝 Connect With Me
 
-🌐 [Portfolio](https://ankit-portfolio-sepia-seven.vercel.app/)  
+**Let's connect and build something useful.**
 
-💼 [LinkedIn](https://www.linkedin.com/in/ankit-raj-55106830a)  
+🌐 [Portfolio](https://ankit-portfolio-sepia-seven.vercel.app/)
+
+💼 [LinkedIn](https://www.linkedin.com/in/ankit-raj-55106830a)
 
 ✉️ [Email](mailto:ankitraj1126p@gmail.com)
 
-</td>
-<td width="40%" valign="middle">
-
-## 💡 My Mindset
-
-**Learn** continuously.  
-**Build** consistently.  
-**Improve** every day.
+🐙 [GitHub](https://github.com/ankitraj1126p-developer)
 
 </td>
 </tr>
