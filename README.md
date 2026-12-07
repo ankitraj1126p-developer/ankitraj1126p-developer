@@ -1,8 +1,30 @@
+
 <div align="center">
 
-<img src="./assets/github-banner.png" alt="Ankit Raj — Aspiring Software Engineer" width="100%">
+<h1>Hi, I'm Ankit Raj 👋</h1>
+
+<h3>Aspiring Software Engineer | MERN Stack Developer</h3>
+
+<p>
+  DSA Enthusiast | CSE Student | Frontend Developer
+</p>
+
+<a href="https://ankit-portfolio-sepia-seven.vercel.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+
+<a href="https://www.linkedin.com/in/ankit-raj-55106830a">
+  <img src="https://img.shields.io/badge/LINKEDIN-1677D2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:ankitraj1126p@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-00CFA6?style=for-the-badge&logo=gmail&logoColor=black"/>
+</a>
 
 </div>
+
+---
+
 
 ## 👋 About Me
 
@@ -60,15 +82,17 @@ Briefly describe what you built and what you learned.
 </table>
 </div>
 
+
 ## 📊 GitHub Overview
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ankitraj1126p-developer&show_icons=true&hide_border=true&bg_color=061626&title_color=00D9FF&icon_color=00CFA6&text_color=EAF5FF&rank_icon=github" alt="Ankit Raj GitHub statistics">
+<img src="https://github-readme-stats.vercel.app/api?username=ankitraj1126p-developer&show_icons=true&hide_border=true&theme=tokyonight" height="165" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitraj1126p-developer&layout=compact&hide_border=true&bg_color=061626&title_color=00D9FF&text_color=EAF5FF" alt="Most used languages">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitraj1126p-developer&layout=compact&hide_border=true&theme=tokyonight" height="165" />
 
 </div>
+
 
 ## 📈 Contribution Graph
 
