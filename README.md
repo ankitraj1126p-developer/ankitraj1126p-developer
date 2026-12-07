@@ -1,71 +1,84 @@
 <div align="center">
 
-<img src="./github-banner.svg" alt="Ankit Raj — Aspiring Software Engineer" width="100%" />
+<img src="./github-banner.svg" width="100%" alt="Midnight navy and electric cyan developer banner">
 
-<img src="https://avatars.githubusercontent.com/u/265487280?v=4" alt="Ankit Raj profile photo" width="150" />
+<table border="0">
+<tr>
+<td width="190" align="center" valign="middle">
+<img src="https://avatars.githubusercontent.com/u/265487280?v=4" width="145" alt="Ankit Raj profile photo">
+</td>
+<td valign="middle" align="left">
 
-# Hi, I'm Ankit Raj 👋
+# Ankit Raj
 
-### Aspiring Software Engineer · MERN Stack Developer
+### Aspiring Software Engineer
 
-Building responsive web applications, exploring full-stack development, and practising problem solving in C++.
+**MERN Stack Developer · React.js · JavaScript · C++ & DSA**
 
-<p>
-  <a href="https://ankit-portfolio-sepia-seven.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/ankit-raj-55106830a"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:ankitraj1126p@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+I build responsive web experiences, learn by shipping practical projects, and enjoy solving problems with code.
 
+<a href="https://ankit-portfolio-sepia-seven.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=061626" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/ankit-raj-55106830a"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:ankitraj1126p@gmail.com"><img src="https://img.shields.io/badge/EMAIL-00CFA6?style=for-the-badge&logo=gmail&logoColor=061626" alt="Email"></a>
+
+</td>
+</tr>
+</table>
 </div>
 
 ---
 
-## 👋 About Me
+## About Me
 
-I'm Ankit Raj, a Computer Science Engineering student at **Shivalik College of Engineering**. I enjoy building responsive web applications, solving problems, and learning modern technologies.
+I'm a Computer Science Engineering student at **Shivalik College of Engineering**, based in Dehradun, India. I enjoy turning ideas into responsive, useful web applications.
 
 - 🎓 Computer Science Engineering student
-- 💻 Focused on frontend and full-stack web development
-- 🌱 Currently strengthening React.js and JavaScript
+- ⚛️ Building with React, JavaScript, HTML and CSS
+- 🌱 Exploring backend development with Node.js, Express and MongoDB
 - 🧠 Practising Data Structures & Algorithms in C++
-- 🛠️ Learning by building practical projects
-- 📍 Dehradun, India
+- 🧩 Interested in clean UI, practical problem-solving and full-stack development
 
-## 🧰 Technical Skills
+## Technology Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,vscode,cpp&theme=dark" alt="Technical skills">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,nodejs,express,mongodb,cpp,git,github,vscode&theme=dark" alt="Ankit's technology stack">
 
 </div>
 
-**Frontend:** HTML5 · CSS3 · JavaScript · React · Tailwind CSS · Bootstrap  
-**Backend (learning):** Node.js · Express.js · MongoDB  
-**Programming:** C++ · SQL  
-**Tools:** Git · GitHub · VS Code
+| Area | Technologies |
+|---|---|
+| Frontend | HTML5, CSS3, JavaScript, React, Tailwind CSS, Bootstrap |
+| Backend — learning | Node.js, Express.js, MongoDB |
+| Programming | C++, SQL |
+| Tools | Git, GitHub, VS Code |
 
-## 🚀 Featured Projects
+## Selected Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🍴 Fork & Flame
-A responsive restaurant website with an interactive menu, cart functionality, and WhatsApp-based table reservation.
+**Restaurant experience built with React**
 
-**Built with:** React · Vite · JavaScript · Tailwind CSS
+A responsive restaurant website with an interactive menu, cart functionality, cuisine categories and WhatsApp-based table reservations.
 
-[View repository](https://github.com/ankitraj1126p-developer/Restaurant-Website) · [Live demo](https://restaurant-website-steel-eta.vercel.app)
+<img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB"> <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white"> <img src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white">
+
+[Source code](https://github.com/ankitraj1126p-developer/Restaurant-Website) · [Live demo](https://restaurant-website-steel-eta.vercel.app)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎓 EduSphere
-A student management dashboard for handling student records, attendance, marks, fees, assignments, and academic events.
+**Student management dashboard**
 
-**Built with:** HTML · CSS · JavaScript · Chart.js · Local Storage
+A dashboard for managing student records, attendance, marks, fees, assignments and academic events, with charts and browser-based storage.
 
-[View repository](https://github.com/ankitraj1126p-developer/EduSphere) · [Live demo](https://edusphere-liard-two.vercel.app/)
+<img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white"> <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=222">
+
+[Source code](https://github.com/ankitraj1126p-developer/EduSphere) · [Live demo](https://edusphere-liard-two.vercel.app/)
 
 </td>
 </tr>
@@ -73,56 +86,55 @@ A student management dashboard for handling student records, attendance, marks, 
 <td width="50%" valign="top">
 
 ### 🌦️ Weather Website
-A weather application that fetches current conditions for a searched city and displays temperature, humidity, wind speed, and weather-based visuals.
+**Real-time city weather lookup**
 
-**Built with:** HTML · CSS · JavaScript · OpenWeather API
+Search for a city and view current conditions, temperature, humidity and wind speed, with weather-responsive visuals.
 
-[View repository](https://github.com/ankitraj1126p-developer/Weather)
+<img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white"> <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=222">
+
+[Source code](https://github.com/ankitraj1126p-developer/Weather)
 
 </td>
 <td width="50%" valign="top">
 
 ### 💼 Personal Portfolio
-A responsive portfolio showcasing projects, skills, education, experience, and contact options.
+**A home for my developer work**
 
-**Built with:** React · Tailwind CSS · Vite
+A responsive portfolio presenting projects, skills, education, experience, certifications and contact options.
 
-[View repository](https://github.com/ankitraj1126p-developer/Ankit-Portfolio) · [Live portfolio](https://ankit-portfolio-sepia-seven.vercel.app/)
+<img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB"> <img src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white"> <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white">
+
+[Source code](https://github.com/ankitraj1126p-developer/Ankit-Portfolio) · [Live portfolio](https://ankit-portfolio-sepia-seven.vercel.app/)
 
 </td>
 </tr>
 </table>
 
-## 📊 GitHub Overview
+## GitHub Activity
 
 <div align="center">
 
-<img height="180" src="./profile/stats.svg" alt="GitHub statistics">
-
-<img height="180" src="./profile/top-langs.svg" alt="Most used languages">
+<img height="175" src="./profile/stats.svg" alt="GitHub statistics">
+<img height="175" src="./profile/top-langs.svg" alt="Most used languages">
 
 </div>
-
-*The cards are generated and saved in this repository by GitHub Actions once daily. Run the **Update GitHub README cards** workflow once to create them for the first time.*
-
-## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ankitraj1126p-developer/ankitraj1126p-developer/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake">
+<img src="https://raw.githubusercontent.com/ankitraj1126p-developer/ankitraj1126p-developer/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation">
 
 </div>
+
+<sub>Statistics cards are generated into this repository by GitHub Actions. The contribution animation is updated by the snake workflow.</sub>
 
 ---
 
-## 🤝 Connect With Me
-
 <div align="center">
 
-<a href="https://ankit-portfolio-sepia-seven.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/ankit-raj-55106830a"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:ankitraj1126p@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+### Let's build something useful.
 
-**Keep Learning · Keep Building · Keep Growing**
+[Portfolio](https://ankit-portfolio-sepia-seven.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ankit-raj-55106830a) · [Email](mailto:ankitraj1126p@gmail.com)
+
+**Keep learning. Keep building. Keep improving.**
 
 </div>
