@@ -57,22 +57,22 @@ I'm a Computer Science Engineering student interested in building useful, user-f
 - Developing portfolio-ready web projects
 - Learning backend development and database integration
 
-## 📊 GitHub Overview
+
+
 
 
 ## 📊 GitHub Overview
 
 <div align="center">
 
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ankitraj1126p-developer&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=60A5FA&text_color=C9D1D9" />
-
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitraj1126p-developer&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,vscode" />
 
   <br/><br/>
 
-  <img width="70%" src="https://streak-stats.demolab.com?user=ankitraj1126p-developer&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ankitraj1126p-developer&bg_color=0D1117&color=A78BFA&line=60A5FA&point=FFFFFF&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
 
 </div>
+
 
 
 ## 🐍 Contribution Graph
