@@ -2,7 +2,7 @@
 
 <img src="./github-banner.svg" alt="Ankit Raj — Aspiring Software Engineer" width="100%" />
 
-<img src="https://github.com/ankitraj1126p-developer.png" alt="Ankit Raj" width="135" style="border-radius:50%;" />
+<img src="https://avatars.githubusercontent.com/u/265487280?v=4" alt="Ankit Raj profile photo" width="150" />
 
 # Hi, I'm Ankit Raj 👋
 
@@ -97,21 +97,13 @@ A responsive portfolio showcasing projects, skills, education, experience, and c
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ankitraj1126p-developer&show_icons=true&hide_border=true&bg_color=0B1422&title_color=22D3EE&icon_color=38BDF8&text_color=E2E8F0&rank_icon=github" alt="GitHub statistics">
+<img height="180" src="./profile/stats.svg" alt="GitHub statistics">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitraj1126p-developer&layout=compact&hide_border=true&bg_color=0B1422&title_color=22D3EE&text_color=E2E8F0" alt="Most used languages">
-
-</div>
-
-*These cards are provided by an external statistics service; they may be temporarily unavailable or rate-limited.*
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ankitraj1126p-developer&bg_color=0B1422&color=E2E8F0&line=22D3EE&point=38BDF8&area=true&hide_border=true" width="100%" alt="GitHub contribution activity">
+<img height="180" src="./profile/top-langs.svg" alt="Most used languages">
 
 </div>
+
+*The cards are generated and saved in this repository by GitHub Actions once daily. Run the **Update GitHub README cards** workflow once to create them for the first time.*
 
 ## 🐍 Contribution Snake
 
