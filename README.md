@@ -66,10 +66,11 @@ I'm a Computer Science Engineering student interested in building useful, user-f
 <div align="center">
 
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,vscode" />
+  
 
   <br/><br/>
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ankitraj1126p-developer&bg_color=0D1117&color=A78BFA&line=60A5FA&point=FFFFFF&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
+ <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ankitraj1126p-developer&bg_color=0D1117&color=A78BFA&line=60A5FA&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity Graph"/>
 
 </div>
 
@@ -79,7 +80,7 @@ I'm a Computer Science Engineering student interested in building useful, user-f
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ankitraj1126p-developer/ankitraj1126p-developer/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%" />
+<img width="100%" src="https://raw.githubusercontent.com/ankitraj1126p-developer/ankitraj1126p-developer/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
 
 </div>
 
