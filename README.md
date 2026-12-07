@@ -70,19 +70,11 @@ I'm a Computer Science Engineering student interested in building useful, user-f
 
   <br/><br/>
 
- <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ankitraj1126p-developer&bg_color=0D1117&color=A78BFA&line=60A5FA&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+
 
 </div>
 
 
-
-## 🐍 Contribution Graph
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/ankitraj1126p-developer/ankitraj1126p-developer/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
-
-</div>
 
 ## 🤝 Connect With Me
 
