@@ -1,49 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">Ankit Raj — Aspiring Software Engineer</title>
-  <desc id="desc">Midnight navy and electric cyan developer banner.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#061626"/>
-      <stop offset=".58" stop-color="#08243A"/>
-      <stop offset="1" stop-color="#063B56"/>
-    </linearGradient>
-    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#00D9FF"/>
-      <stop offset="1" stop-color="#00CFA6"/>
-    </linearGradient>
-    <radialGradient id="halo">
-      <stop offset="0" stop-color="#00D9FF" stop-opacity=".24"/>
-      <stop offset="1" stop-color="#00D9FF" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
-  <circle cx="1000" cy="160" r="270" fill="url(#halo)"/>
-  <g fill="none" stroke="#00D9FF" stroke-opacity=".20" stroke-width="2">
-    <path d="M0 70 H210 L260 120 H420"/>
-    <path d="M0 285 H180 L230 235 H390"/>
-    <path d="M830 0 V70 L880 120 H1200"/>
-    <path d="M900 340 V270 L950 220 H1200"/>
-    <path d="M720 0 V50 L770 100"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Ankit Raj | Aspiring Software Engineer</title>
+<desc id="desc">A premium midnight navy and electric cyan developer header with a code editor illustration.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#061321"/><stop offset=".52" stop-color="#08263D"/><stop offset="1" stop-color="#04101E"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00D9FF"/><stop offset="1" stop-color="#00CFA6"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#102D44"/><stop offset="1" stop-color="#071827"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#00D9FF" stop-opacity=".30"/><stop offset="1" stop-color="#00D9FF" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="1200" height="330" rx="24" fill="url(#bg)"/>
+<circle cx="1000" cy="160" r="280" fill="url(#glow)"/>
+<path d="M0 255 C190 195 250 320 430 260 S710 170 860 250 S1070 300 1200 220 V330 H0Z" fill="#06253B" opacity=".70"/>
+<g fill="none" stroke="#0EA5C9" stroke-opacity=".22" stroke-width="2">
+  <path d="M0 55 H245 L285 95 H420"/><path d="M0 286 H190 L236 240 H360"/>
+  <path d="M790 0 V42 L836 88 H1200"/><path d="M910 330 V286 L960 236 H1200"/>
+</g>
+<g fill="#67E8F9" opacity=".8"><circle cx="245" cy="55" r="4"/><circle cx="420" cy="95" r="4"/><circle cx="190" cy="286" r="4"/><circle cx="360" cy="240" r="4"/><circle cx="790" cy="42" r="4"/><circle cx="960" cy="236" r="4"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="76" y="90" font-size="22" font-weight="700" fill="#67E8F9" letter-spacing="4">DEVELOPER PORTFOLIO</text>
+  <text x="74" y="164" font-size="66" font-weight="800" fill="#F0F9FF">Ankit Raj</text>
+  <rect x="78" y="184" width="390" height="4" rx="2" fill="url(#accent)"/>
+  <text x="78" y="225" font-size="25" fill="#D5EAF5">Aspiring Software Engineer</text>
+  <text x="78" y="265" font-size="18" fill="#93B8CC">React.js  •  JavaScript  •  C++ &amp; DSA  •  Full-stack learning</text>
+  <g transform="translate(800 52)">
+    <rect x="0" y="0" width="330" height="220" rx="16" fill="#00D9FF" opacity=".12" filter="url(#shadow)"/>
+    <rect x="0" y="0" width="330" height="220" rx="16" fill="url(#panel)" stroke="#1B5973" stroke-width="2"/>
+    <path d="M0 44 H330" stroke="#1B5973" stroke-width="2"/>
+    <circle cx="24" cy="22" r="5" fill="#FB7185"/><circle cx="44" cy="22" r="5" fill="#FBBF24"/><circle cx="64" cy="22" r="5" fill="#34D399"/>
+    <text x="24" y="82" fill="#67E8F9" font-family="monospace" font-size="17">const developer = {</text>
+    <text x="44" y="113" fill="#E0F2FE" font-family="monospace" font-size="16">name: "Ankit Raj",</text>
+    <text x="44" y="144" fill="#E0F2FE" font-family="monospace" font-size="16">focus: "Web development",</text>
+    <text x="44" y="175" fill="#A7F3D0" font-family="monospace" font-size="16">mindset: "Always learning"</text>
+    <text x="24" y="205" fill="#67E8F9" font-family="monospace" font-size="17">};</text>
   </g>
-  <g fill="#67E8F9" opacity=".7">
-    <circle cx="210" cy="70" r="4"/><circle cx="420" cy="120" r="4"/>
-    <circle cx="180" cy="285" r="4"/><circle cx="390" cy="235" r="4"/>
-    <circle cx="830" cy="70" r="4"/><circle cx="950" cy="220" r="4"/>
-    <circle cx="720" cy="50" r="4"/>
-  </g>
-  <path d="M720 340 L880 180 L980 260 L1120 120 L1200 200 V340Z" fill="#07334C" opacity=".8"/>
-  <path d="M850 340 L1020 230 L1090 280 L1200 205 V340Z" fill="#05263C"/>
-  <g font-family="Arial, Helvetica, sans-serif">
-    <text x="76" y="100" fill="#22D3EE" font-size="30" font-weight="700">&lt;/&gt;</text>
-    <text x="76" y="158" fill="#EAF5FF" font-size="30">Hello, I'm</text>
-    <text x="76" y="230" fill="url(#cyan)" font-size="76" font-weight="800">Ankit Raj</text>
-    <rect x="78" y="250" width="485" height="4" rx="2" fill="url(#cyan)"/>
-    <text x="80" y="296" fill="#D8EAF6" font-size="25">Aspiring Software Engineer  |  MERN Stack Developer</text>
-  </g>
-  <g transform="translate(925 100)" opacity=".98">
-    <rect x="0" y="0" width="176" height="112" rx="15" fill="#061626" stroke="#00D9FF" stroke-width="3"/>
-    <path d="M20 31 H150 M20 51 H120 M20 71 H138 M20 91 H91" stroke="#38BDF8" stroke-width="5" stroke-linecap="round" opacity=".8"/>
-    <path d="M88 112 V143 M42 143 H134" stroke="#00D9FF" stroke-width="5" stroke-linecap="round"/>
-    <text x="138" y="161" fill="#67E8F9" font-size="22" font-weight="700">BUILD</text>
-  </g>
+</g>
 </svg>
