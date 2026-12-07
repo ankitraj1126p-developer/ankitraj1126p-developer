@@ -1,25 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
-<title id="title">Midnight navy and electric cyan developer banner</title>
-<desc id="desc">Abstract software engineering banner with cyan circuit paths and a code window.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">Ankit Raj — Aspiring Software Engineer</title>
+<desc id="desc">Midnight navy developer hero with electric cyan highlights, a laptop showing code, a plant, coffee and books.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#061321"/><stop offset=".55" stop-color="#082B43"/><stop offset="1" stop-color="#04101D"/></linearGradient>
- <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00D9FF"/><stop offset="1" stop-color="#00CFA6"/></linearGradient>
- <radialGradient id="glow"><stop offset="0" stop-color="#00D9FF" stop-opacity=".24"/><stop offset="1" stop-color="#00D9FF" stop-opacity="0"/></radialGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#061321"/><stop offset=".56" stop-color="#08263D"/><stop offset="1" stop-color="#04101D"/></linearGradient>
+ <linearGradient id="cy" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00D9FF"/><stop offset="1" stop-color="#00CFA6"/></linearGradient>
+ <radialGradient id="halo"><stop offset="0" stop-color="#00D9FF" stop-opacity=".30"/><stop offset="1" stop-color="#00D9FF" stop-opacity="0"/></radialGradient>
+ <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#102C45"/><stop offset="1" stop-color="#071321"/></linearGradient>
 </defs>
-<rect width="1200" height="220" rx="22" fill="url(#bg)"/>
-<circle cx="920" cy="95" r="270" fill="url(#glow)"/>
-<g fill="none" stroke="#0EA5C9" stroke-opacity=".28" stroke-width="2">
- <path d="M0 48 H210 L255 92 H430"/><path d="M0 178 H170 L220 130 H390"/>
- <path d="M740 0 V45 L790 95 H1200"/><path d="M840 220 V176 L890 126 H1200"/>
- <path d="M525 0 V45 L570 90"/><path d="M630 220 V175 L675 130"/>
+<rect width="1200" height="310" rx="22" fill="url(#bg)"/>
+<circle cx="960" cy="145" r="280" fill="url(#halo)"/>
+<path d="M0 250 C180 210 280 290 440 250 S710 195 860 250 S1080 280 1200 230 V310 H0Z" fill="#06243A" opacity=".75"/>
+<g fill="none" stroke="#0EA5C9" stroke-opacity=".27" stroke-width="2">
+ <path d="M0 48 H140 L182 90 H300"/><path d="M0 275 H115 L160 230 H300"/>
+ <path d="M860 0 V32 L900 72 H1200"/><path d="M1010 310 V264 L1050 224 H1200"/>
 </g>
-<g fill="#67E8F9"><circle cx="210" cy="48" r="4"/><circle cx="430" cy="92" r="4"/><circle cx="170" cy="178" r="4"/><circle cx="390" cy="130" r="4"/><circle cx="740" cy="45" r="4"/><circle cx="890" cy="126" r="4"/></g>
-<g transform="translate(825 48)">
- <rect x="0" y="0" width="265" height="126" rx="14" fill="#071827" stroke="#0EA5C9" stroke-width="2"/>
- <path d="M0 34 H265" stroke="#164E63" stroke-width="2"/>
- <circle cx="20" cy="17" r="4" fill="#FB7185"/><circle cx="36" cy="17" r="4" fill="#FBBF24"/><circle cx="52" cy="17" r="4" fill="#34D399"/>
- <path d="M22 57 H112 M22 75 H175 M22 93 H136 M22 111 H90" stroke="url(#line)" stroke-width="5" stroke-linecap="round" opacity=".82"/>
- <path d="M198 57 L215 73 L198 89 M232 57 L215 73 L232 89" fill="none" stroke="#67E8F9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#67E8F9" opacity=".8"><circle cx="140" cy="48" r="4"/><circle cx="300" cy="90" r="4"/><circle cx="115" cy="275" r="4"/><circle cx="300" cy="230" r="4"/><circle cx="860" cy="32" r="4"/><circle cx="1050" cy="224" r="4"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="54" y="68" font-size="20" letter-spacing="4" fill="#67E8F9" font-weight="700">HELLO, I'M</text>
+ <text x="50" y="147" font-size="72" font-weight="800" fill="#F0F9FF">Ankit <tspan fill="url(#cy)">Raj</tspan></text>
+ <rect x="54" y="166" width="420" height="4" rx="2" fill="url(#cy)"/>
+ <text x="54" y="212" font-size="29" fill="#E2F5FF" font-weight="700">Aspiring Software Engineer</text>
+ <text x="54" y="253" font-size="21" fill="#9EC5D8">MERN Stack Developer  ·  DSA Enthusiast  ·  CSE Student</text>
 </g>
-<path d="M0 208 H1200" stroke="url(#line)" stroke-width="4" opacity=".9"/>
+<!-- Laptop -->
+<g transform="translate(690 62)">
+ <rect x="40" y="0" width="300" height="174" rx="14" fill="#06101B" stroke="#00BBDD" stroke-width="4"/>
+ <rect x="54" y="15" width="272" height="145" rx="7" fill="url(#screen)"/>
+ <circle cx="190" cy="8" r="2.5" fill="#67E8F9"/>
+ <g stroke-linecap="round" stroke-width="4">
+  <path d="M78 42 H165" stroke="#22D3EE"/><path d="M78 62 H235" stroke="#60A5FA"/>
+  <path d="M95 82 H210" stroke="#34D399"/><path d="M95 102 H258" stroke="#A5B4FC"/>
+  <path d="M78 122 H183" stroke="#22D3EE"/><path d="M95 142 H226" stroke="#34D399"/>
+ </g>
+ <path d="M20 176 H360 L388 197 Q390 205 375 205 H5 Q-10 205 -8 197Z" fill="#91A8B8" stroke="#C7E7F1" stroke-width="2"/>
+ <rect x="151" y="180" width="88" height="8" rx="4" fill="#607D8B"/>
+</g>
+<!-- Plant -->
+<g transform="translate(620 95)" stroke="#1DD1A1" stroke-width="4" fill="#0B866F">
+ <path d="M38 117 Q20 63 1 50 Q-5 103 38 117Z"/><path d="M43 117 Q36 44 62 13 Q84 67 43 117Z"/><path d="M46 116 Q63 60 101 48 Q100 100 46 116Z"/><path d="M42 117 Q13 89 -13 91 Q4 130 42 117Z"/>
+ <path d="M42 112 V132" stroke="#A7F3D0"/><path d="M14 132 H76 L68 177 H22Z" fill="#15465C" stroke="#22D3EE"/>
+ <path d="M17 143 H72" stroke="#67E8F9" opacity=".5"/>
+</g>
+<!-- Books -->
+<g transform="translate(1085 100)">
+ <rect x="0" y="95" width="92" height="23" rx="3" fill="#14536D"/><rect x="8" y="68" width="96" height="24" rx="3" fill="#0E7890"/><rect x="0" y="40" width="90" height="24" rx="3" fill="#123D5A"/>
+ <path d="M18 105 H65 M25 79 H90 M14 51 H70" stroke="#67E8F9" stroke-width="3" opacity=".65"/>
+</g>
+<!-- coffee -->
+<g transform="translate(1015 225)">
+ <rect x="0" y="0" width="53" height="39" rx="8" fill="#0F5268" stroke="#67E8F9" stroke-width="2"/>
+ <path d="M53 9 Q75 8 67 27 Q62 37 53 33" fill="none" stroke="#67E8F9" stroke-width="4"/>
+ <path d="M15 -8 Q7 -20 18 -28 M30 -8 Q22 -20 33 -28" stroke="#B4E6EF" stroke-width="3" stroke-linecap="round" fill="none"/>
+</g>
 </svg>
