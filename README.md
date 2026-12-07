@@ -1,54 +1,52 @@
 <div align="center">
 
-<img src="github-banner.svg" alt="Ankit Raj – Aspiring Software Engineer and MERN Stack Developer" width="100%" />
+<img src="assets/github-banner.png" width="100%" alt="Ankit Raj GitHub Banner"/>
 
-<br/>
+# Hi, I'm Ankit Raj 👋
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://ankit-portfolio-sepia-seven.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankit-raj-55106830a)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ankitraj1126p@gmail.com)
+### Aspiring Software Engineer
+
+MERN Stack Developer | DSA Enthusiast | CSE Student
 
 </div>
 
 ---
 
+---
+
 ## 👋 About Me
 
-I'm a Computer Science Engineering student interested in building useful, user-friendly web applications and becoming a strong software engineer.
+I'm Ankit Raj, a Computer Science Engineering student
+passionate about building modern and user-friendly applications.
 
-- 🎓 Computer Science Engineering student at Shivalik College of Engineering
-- 💻 Focused on frontend and full-stack web development
-- 🌱 Currently learning React.js and strengthening JavaScript
-- 🧠 Practising Data Structures & Algorithms in C++
-- 🛠️ Building projects and learning by shipping
+- 🎓 Computer Science Engineering Student
+- 💻 MERN Stack Developer
+- 🌱 Learning backend development
+- 🧠 Practising Data Structures and Algorithms in C++
+- 🚀 Building real-world projects
 - 📍 Dehradun, India
 
-## 🧰 Tech Stack
+## 🎯 My Goal
 
-**Languages**
+To become a skilled Software Engineer and contribute
+to impactful technology projects.
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+## ⚙️ Technical Skills
 
-**Frontend**
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,vscode,cpp&theme=dark" />
+</p>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+## 🚀 Featured Projects
 
-**Currently exploring**
+### 🌦️ Mausam Khabar
+Weather application with city search and live weather data.
 
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+### 🌾 Digital Mandi
+Platform connecting farmers and buyers.
 
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+### 🔄 SkillSwap
+Platform for peer-to-peer skill exchange.
 
 ## 🚀 What I'm Working On
 
@@ -65,14 +63,17 @@ I'm a Computer Science Engineering student interested in building useful, user-f
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,vscode" />
-  
+<img width="48%"
+src="https://github-readme-stats.vercel.app/api?username=ankitraj1126p-developer&show_icons=true&theme=tokyonight&hide_border=true" />
 
-  <br/><br/>
-
-
+<img width="48%"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitraj1126p-developer&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
+
+## 📈 Contribution Activity
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ankitraj1126p-developer&theme=react-dark&hide_border=true)](https://github.com/ankitraj1126p-developer)
 
 
 
