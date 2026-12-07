@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/github-banner.svg" alt="Ankit Raj — Aspiring Software Engineer and MERN Stack Developer" width="100%" />
+<img src="github-banner.svg" alt="Ankit Raj – Aspiring Software Engineer and MERN Stack Developer" width="100%" />
 
 <br/>
 
