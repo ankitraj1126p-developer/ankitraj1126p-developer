@@ -85,22 +85,33 @@ Briefly describe what you built and what you learned.
 
 ## 📊 GitHub Overview
 
+
+<h2 align="center">📊 GitHub Overview</h2>
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ankitraj1126p-developer&show_icons=true&hide_border=true&theme=tokyonight" height="165" />
+<img height="180"
+src="https://github-readme-stats.vercel.app/api?username=ankitraj1126p-developer&show_icons=true&theme=tokyonight&hide_border=true"
+alt="GitHub Statistics" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitraj1126p-developer&layout=compact&hide_border=true&theme=tokyonight" height="165" />
+<img height="180"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitraj1126p-developer&layout=compact&theme=tokyonight&hide_border=true"
+alt="Most Used Languages" />
 
 </div>
 
 
-## 📈 Contribution Graph
+
+<h2 align="center">📈 Contribution Graph</h2>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ankitraj1126p-developer&bg_color=061626&color=EAF5FF&line=00D9FF&point=00CFA6&area=true&hide_border=true" width="100%" alt="GitHub contribution activity">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ankitraj1126p-developer&theme=tokyo-night&hide_border=true"
+width="100%"
+alt="GitHub Contribution Graph" />
 
 </div>
+
 
 ## 🤝 Connect With Me
 
