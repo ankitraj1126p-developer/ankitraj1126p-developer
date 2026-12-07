@@ -2,20 +2,18 @@
 
 <table>
 <tr>
-<td width="24%" align="center" valign="middle">
-<img src="https://avatars.githubusercontent.com/u/265487280?v=4" width="170" alt="Ankit Raj profile photo">
+<td width="23%" align="center" valign="middle">
+<img src="https://avatars.githubusercontent.com/u/265487280?v=4" width="190" alt="Ankit Raj">
 </td>
-<td width="76%" valign="middle">
-<img src="./github-banner.svg" width="100%" alt="Ankit Raj developer banner">
+<td width="77%" valign="middle">
+<img src="./github-banner.svg" width="100%" alt="Ankit Raj — developer banner">
 </td>
 </tr>
 </table>
 
-<p>
 <a href="https://ankit-portfolio-sepia-seven.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=061626" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/ankit-raj-55106830a"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:ankitraj1126p@gmail.com"><img src="https://img.shields.io/badge/EMAIL-00CFA6?style=for-the-badge&logo=gmail&logoColor=061626" alt="Email"></a>
-</p>
 
 </div>
 
@@ -23,30 +21,31 @@
 
 <table>
 <tr>
-<td width="52%" valign="top">
+<td width="51%" valign="top">
 
 ## 👋 About Me
 
-I'm **Ankit Raj**, a Computer Science Engineering student at **Shivalik College of Engineering**. I enjoy creating responsive web experiences and learning how full-stack applications are built.
+I'm **Ankit Raj**, a Computer Science Engineering student at **Shivalik College of Engineering**, based in Dehradun, India.
 
 - 🎓 CSE Student
 - 💻 MERN Stack Developer
 - ⚛️ React.js and frontend development
 - 🧠 Practising DSA in C++
-- 🛠️ Building real-world web projects
-- 📍 Dehradun, India
+- 🚀 Building real-world web projects
+- 🌱 Learning backend development
 
 </td>
-<td width="48%" valign="middle">
+<td width="49%" valign="middle">
 
 ## 🎯 My Goal
 
-To become a skilled **Software Engineer**, strengthen my full-stack development skills, and contribute to useful technology products.
+To become a skilled **Software Engineer** and contribute to impactful technology projects.
 
-<br/>
+<br>
 
 <img src="https://img.shields.io/badge/FOCUS-Continuous%20Learning-00D9FF?style=for-the-badge&labelColor=0B1422" alt="Continuous learning">
-<img src="https://img.shields.io/badge/MINDSET-Build%20%7C%20Learn%20%7C%20Improve-00CFA6?style=for-the-badge&labelColor=0B1422" alt="Build learn improve">
+<br><br>
+<img src="https://img.shields.io/badge/MINDSET-Build%20%7C%20Learn%20%7C%20Grow-00CFA6?style=for-the-badge&labelColor=0B1422" alt="Build learn grow">
 
 </td>
 </tr>
@@ -58,16 +57,7 @@ To become a skilled **Software Engineer**, strengthen my full-stack development 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,cpp,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, C++, Git, GitHub and VS Code">
-
-</div>
-
-<div align="center">
-
-| **Frontend** | **Backend — learning** | **Programming & Tools** |
-|:---:|:---:|:---:|
-| HTML · CSS · JavaScript | Node.js · Express | C++ · SQL |
-| React · Bootstrap | MongoDB | Git · GitHub · VS Code |
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,vscode,cpp&theme=dark" alt="HTML CSS JavaScript React Node Express MongoDB Git GitHub VS Code C++">
 
 </div>
 
@@ -81,49 +71,43 @@ To become a skilled **Software Engineer**, strengthen my full-stack development 
 
 ### 🍴 Fork & Flame
 
-**Restaurant website**
+**Restaurant Website**
 
-A responsive restaurant experience with an interactive menu, cart functionality, cuisine categories and WhatsApp-based table reservations.
+A responsive restaurant experience with interactive menu categories, cart functionality, food ratings and WhatsApp table reservations.
 
-<img src="https://img.shields.io/badge/REACT-20232A?logo=react&logoColor=61DAFB" alt="React">
-<img src="https://img.shields.io/badge/VITE-646CFF?logo=vite&logoColor=white" alt="Vite">
-<img src="https://img.shields.io/badge/TAILWIND-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind">
+**Tech:** React · Vite · Tailwind CSS
 
-[View project ↗](https://github.com/ankitraj1126p-developer/Restaurant-Website)
+[<img src="https://img.shields.io/badge/VIEW%20PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=061626" alt="View Fork and Flame">](https://github.com/ankitraj1126p-developer/Restaurant-Website)
 
-[Live demo ↗](https://restaurant-website-steel-eta.vercel.app)
+[Live demo](https://restaurant-website-steel-eta.vercel.app)
 
 </td>
 <td width="33%" valign="top">
 
 ### 🎓 EduSphere
 
-**Student management system**
+**Student Management**
 
-A dashboard to manage student records, attendance, marks, fees, assignments and academic events, with charts and browser-based storage.
+A management dashboard for student records, attendance, marks, fees, assignments and academic events, with charts and browser storage.
 
-<img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" alt="HTML">
-<img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" alt="CSS">
-<img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=222" alt="JavaScript">
+**Tech:** HTML · CSS · JavaScript · Chart.js
 
-[View project ↗](https://github.com/ankitraj1126p-developer/EduSphere)
+[<img src="https://img.shields.io/badge/VIEW%20PROJECT-00CFA6?style=for-the-badge&logo=github&logoColor=061626" alt="View EduSphere">](https://github.com/ankitraj1126p-developer/EduSphere)
 
-[Live demo ↗](https://edusphere-liard-two.vercel.app/)
+[Live demo](https://edusphere-liard-two.vercel.app/)
 
 </td>
 <td width="33%" valign="top">
 
 ### 🌦️ Weather Website
 
-**Live weather application**
+**Weather Application**
 
-Search by city to view current weather, temperature, humidity and wind speed, with visuals that respond to weather conditions.
+A city-search weather app showing current temperature, humidity, wind speed and weather-responsive visuals.
 
-<img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" alt="HTML">
-<img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" alt="CSS">
-<img src="https://img.shields.io/badge/JS-F7DF1E?logo=javascript&logoColor=222" alt="JavaScript">
+**Tech:** HTML · CSS · JavaScript · OpenWeather API
 
-[View project ↗](https://github.com/ankitraj1126p-developer/Weather)
+[<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Weather project">](https://github.com/ankitraj1126p-developer/Weather)
 
 </td>
 </tr>
@@ -131,12 +115,7 @@ Search by city to view current weather, temperature, humidity and wind speed, wi
 
 <div align="center">
 
-<a href="https://github.com/ankitraj1126p-developer/Ankit-Portfolio">
-<img src="https://img.shields.io/badge/Explore%20My%20Portfolio%20Project-0B1422?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Explore portfolio project">
-</a>
-<a href="https://ankit-portfolio-sepia-seven.vercel.app/">
-<img src="https://img.shields.io/badge/View%20Live%20Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=061626" alt="View live portfolio">
-</a>
+<a href="https://github.com/ankitraj1126p-developer/Ankit-Portfolio">Explore my Personal Portfolio repository ↗</a> · <a href="https://ankit-portfolio-sepia-seven.vercel.app/">Visit live portfolio ↗</a>
 
 </div>
 
@@ -146,8 +125,8 @@ Search by city to view current weather, temperature, humidity and wind speed, wi
 
 <div align="center">
 
-<img height="180" src="./profile/stats.svg" alt="Ankit Raj GitHub statistics">
-<img height="180" src="./profile/top-langs.svg" alt="Most used programming languages">
+<img height="175" src="./profile/stats.svg" alt="Ankit Raj GitHub statistics">
+<img height="175" src="./profile/top-langs.svg" alt="Ankit Raj most used languages">
 
 </div>
 
@@ -155,7 +134,7 @@ Search by city to view current weather, temperature, humidity and wind speed, wi
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ankitraj1126p-developer/ankitraj1126p-developer/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation">
+<img src="https://raw.githubusercontent.com/ankitraj1126p-developer/ankitraj1126p-developer/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution graph">
 
 </div>
 
@@ -163,29 +142,24 @@ Search by city to view current weather, temperature, humidity and wind speed, wi
 
 <table>
 <tr>
-<td width="55%" valign="middle">
+<td width="60%" valign="middle">
 
 ## 🤝 Connect With Me
 
-**Let's connect and build something useful.**
+🌐 [Portfolio](https://ankit-portfolio-sepia-seven.vercel.app/)  
 
-<a href="https://ankit-portfolio-sepia-seven.vercel.app/">🌐 Portfolio</a>  
+💼 [LinkedIn](https://www.linkedin.com/in/ankit-raj-55106830a)  
 
-<a href="https://www.linkedin.com/in/ankit-raj-55106830a">💼 LinkedIn</a>  
-
-<a href="mailto:ankitraj1126p@gmail.com">✉️ Email</a>  
-
-<a href="https://github.com/ankitraj1126p-developer">🐙 GitHub</a>
+✉️ [Email](mailto:ankitraj1126p@gmail.com)
 
 </td>
-<td width="45%" valign="middle">
+<td width="40%" valign="middle">
 
-### 💡 Developer Mindset
+## 💡 My Mindset
 
-Learn continuously.  
-Build consistently.  
-Solve real problems.  
-Improve every day.
+**Learn** continuously.  
+**Build** consistently.  
+**Improve** every day.
 
 </td>
 </tr>
