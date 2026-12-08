@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="260" viewBox="0 0 420 260" role="img" aria-labelledby="title desc">
+<title id="title">Developer workspace illustration</title>
+<desc id="desc">A laptop with code on screen, books, a coffee cup and a small plant in navy, cyan and teal.</desc>
+<defs>
+  <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B2236"/><stop offset="1" stop-color="#061321"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123B55"/><stop offset="1" stop-color="#071522"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00D9FF"/><stop offset="1" stop-color="#00CFA6"/></linearGradient>
+</defs>
+<rect x="6" y="6" width="408" height="248" rx="22" fill="url(#base)" stroke="#16465C" stroke-width="2"/>
+<circle cx="328" cy="66" r="94" fill="#00D9FF" opacity=".06"/>
+<!-- window-like soft detail -->
+<path d="M24 207 H394" stroke="#15506A" stroke-width="2"/>
+<!-- plant -->
+<g transform="translate(36 68)">
+ <path d="M42 112 C15 77 8 45 17 26 C40 43 50 78 42 112Z" fill="#0E9A83"/>
+ <path d="M45 111 C34 55 44 20 69 8 C76 47 66 84 45 111Z" fill="#1EC69B"/>
+ <path d="M48 112 C65 66 91 49 110 52 C100 84 76 106 48 112Z" fill="#0B806F"/>
+ <path d="M42 109 Q45 69 66 31" stroke="#A7F3D0" stroke-width="2" fill="none"/>
+ <path d="M46 115 H96 L89 171 H52Z" fill="#103A50" stroke="#00B8D5" stroke-width="2"/>
+ <path d="M50 128 H92" stroke="#67E8F9" stroke-opacity=".45" stroke-width="2"/>
+</g>
+<!-- laptop -->
+<g transform="translate(130 44)">
+ <rect x="8" y="0" width="210" height="142" rx="12" fill="#081521" stroke="#1A7590" stroke-width="3"/>
+ <rect x="19" y="11" width="188" height="120" rx="5" fill="url(#screen)"/>
+ <path d="M33 31 H86" stroke="#22D3EE" stroke-width="4" stroke-linecap="round"/>
+ <path d="M33 48 H157" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+ <path d="M47 65 H137" stroke="#34D399" stroke-width="4" stroke-linecap="round"/>
+ <path d="M47 82 H177" stroke="#A5B4FC" stroke-width="4" stroke-linecap="round"/>
+ <path d="M33 99 H111" stroke="#22D3EE" stroke-width="4" stroke-linecap="round"/>
+ <path d="M47 116 H148" stroke="#34D399" stroke-width="4" stroke-linecap="round"/>
+ <path d="M0 144 H226 L244 161 Q245 169 234 169 H-9 Q-18 169 -16 161Z" fill="#7896A7" stroke="#B6DAE7" stroke-width="2"/>
+ <rect x="86" y="146" width="58" height="5" rx="2.5" fill="#31586D"/>
+</g>
+<!-- books -->
+<g transform="translate(304 130)">
+ <rect x="0" y="50" width="83" height="19" rx="3" fill="#15516B"/>
+ <rect x="8" y="27" width="82" height="19" rx="3" fill="#0C7790"/>
+ <rect x="0" y="4" width="82" height="19" rx="3" fill="#16425C"/>
+ <path d="M15 59 H65 M21 36 H78 M14 13 H64" stroke="#67E8F9" stroke-width="2.5" opacity=".65"/>
+</g>
+<!-- cup -->
+<g transform="translate(275 194)">
+ <path d="M0 0 H43 L39 37 Q20 46 4 37Z" fill="#0D546B" stroke="#22D3EE" stroke-width="2"/>
+ <path d="M43 8 Q64 5 60 23 Q57 34 40 30" fill="none" stroke="#67E8F9" stroke-width="3"/>
+ <path d="M12 -8 Q5 -18 14 -25 M27 -8 Q20 -18 29 -25" stroke="#B7E6EF" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</g>
+<path d="M22 225 H398" stroke="url(#cyan)" stroke-width="3" opacity=".7"/>
+</svg>
