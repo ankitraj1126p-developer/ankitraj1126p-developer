@@ -1,29 +1,10 @@
 <div align="center">
 
-<table>
-<tr>
-<td width="21%" align="center" valign="middle">
-<img src="https://avatars.githubusercontent.com/u/265487280?v=4" width="165" alt="Ankit Raj">
-</td>
-<td width="43%" valign="middle">
-
-# Ankit Raj
-
-### Aspiring Software Engineer
-
-**MERN Stack Development · React.js · C++ & DSA**
-
-Computer Science Engineering student building responsive web experiences and learning full-stack development.
+<img src="./github-banner.svg" width="100%" alt="Ankit Raj — developer banner">
 
 <a href="https://ankit-portfolio-sepia-seven.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=061626" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/ankit-raj-55106830a"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-
-</td>
-<td width="36%" align="center" valign="middle">
-<img src="./assets/workspace.svg" width="100%" alt="Developer desk with laptop and code">
-</td>
-</tr>
-</table>
+<a href="mailto:ankitraj1126p@gmail.com"><img src="https://img.shields.io/badge/EMAIL-00CFA6?style=for-the-badge&logo=gmail&logoColor=061626" alt="Email"></a>
 
 </div>
 
@@ -35,23 +16,22 @@ Computer Science Engineering student building responsive web experiences and lea
 
 ## 👋 About Me
 
-I'm a Computer Science Engineering student at **Shivalik College of Engineering**, based in Dehradun, India.
+I'm **Ankit Raj**, a Computer Science Engineering student at **Shivalik College of Engineering**, based in Dehradun, India.
 
-- 🎓 Computer Science Engineering
+- 🎓 Computer Science Engineering student
 - ⚛️ Building interfaces with React and JavaScript
 - 💻 Exploring MERN stack development
 - 🧠 Practising Data Structures & Algorithms in C++
-- 🛠️ Learning through practical web projects
+- 🚀 Building practical web projects
 
 </td>
 <td width="46%" valign="middle">
 
 ## 🎯 My Goal
 
-To grow into a well-rounded Software Engineer who can turn real problems into thoughtful, reliable digital products.
+To become a skilled **Software Engineer** and contribute to impactful technology projects.
 
 **Current focus**
-
 - Strengthening React and JavaScript
 - Learning backend development
 - Improving problem-solving with C++
@@ -66,21 +46,7 @@ To grow into a well-rounded Software Engineer who can turn real problems into th
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,vscode,cpp&theme=dark" alt="HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, Git, GitHub, VS Code and C++">
-
-</div>
-
-<div align="center">
-
-<sub><b>Frontend</b> · HTML5 · CSS3 · JavaScript · React · Tailwind CSS · Bootstrap</sub>
-
-<br>
-
-<sub><b>Backend — learning</b> · Node.js · Express.js · MongoDB</sub>
-
-<br>
-
-<sub><b>Programming & tools</b> · C++ · SQL · Git · GitHub · VS Code</sub>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,vscode,cpp&theme=dark" alt="Technical skills">
 
 </div>
 
@@ -98,9 +64,7 @@ To grow into a well-rounded Software Engineer who can turn real problems into th
 
 A responsive restaurant site with an interactive menu, category browsing, cart functionality, food ratings and WhatsApp table reservations.
 
-**Stack**
-
-<img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind">
+**Stack:** React · Vite · Tailwind CSS
 
 [Repository ↗](https://github.com/ankitraj1126p-developer/Restaurant-Website)
 
@@ -113,11 +77,9 @@ A responsive restaurant site with an interactive menu, category browsing, cart f
 
 **Student management system**
 
-A dashboard to manage student records, attendance, marks, fees, assignments and academic events, with charts and browser-based data storage.
+A dashboard for student records, attendance, marks, fees, assignments and academic events, with charts and browser-based storage.
 
-**Stack**
-
-<img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" alt="CSS"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=222" alt="JavaScript">
+**Stack:** HTML · CSS · JavaScript · Chart.js
 
 [Repository ↗](https://github.com/ankitraj1126p-developer/EduSphere)
 
@@ -130,13 +92,15 @@ A dashboard to manage student records, attendance, marks, fees, assignments and 
 
 **City weather application**
 
-A weather app that searches by city and displays current temperature, humidity and wind speed with weather-responsive visuals.
+Search by city to view current temperature, humidity and wind speed, with weather-responsive visuals.
 
-**Stack**
-
-<img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" alt="CSS"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=222" alt="JavaScript">
+**Stack:** HTML · CSS · JavaScript · OpenWeather API
 
 [Repository ↗](https://github.com/ankitraj1126p-developer/Weather)
+
+[Live demo ↗](https://ankitraj1126p-developer.github.io/Weather/)
+
+<sub>GitHub Pages link; enable Pages using GitHub Actions in the Weather repo settings to activate it.</sub>
 
 </td>
 </tr>
@@ -144,8 +108,7 @@ A weather app that searches by city and displays current temperature, humidity a
 
 <div align="center">
 
-<a href="https://github.com/ankitraj1126p-developer/Ankit-Portfolio">Explore my Personal Portfolio repository ↗</a> &nbsp; · &nbsp;
-<a href="https://ankit-portfolio-sepia-seven.vercel.app/">Open live portfolio ↗</a>
+[Explore my Personal Portfolio repository ↗](https://github.com/ankitraj1126p-developer/Ankit-Portfolio) · [Visit live portfolio ↗](https://ankit-portfolio-sepia-seven.vercel.app/)
 
 </div>
 
@@ -162,10 +125,6 @@ A weather app that searches by city and displays current temperature, humidity a
 
 ---
 
-<table>
-<tr>
-<td width="62%" valign="top">
-
 ## 🐍 Contribution Graph
 
 <div align="center">
@@ -174,24 +133,20 @@ A weather app that searches by city and displays current temperature, humidity a
 
 </div>
 
-</td>
-<td width="38%" valign="middle">
+---
 
 ## 🤝 Connect With Me
 
+<div align="center">
+
 **Open to learning, collaboration and building useful products.**
 
-🌐 [Portfolio](https://ankit-portfolio-sepia-seven.vercel.app/)
+<a href="https://ankit-portfolio-sepia-seven.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=for-the-badge&logo=vercel&logoColor=061626" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/ankit-raj-55106830a"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:ankitraj1126p@gmail.com"><img src="https://img.shields.io/badge/EMAIL-00CFA6?style=for-the-badge&logo=gmail&logoColor=061626" alt="Email"></a>
+<a href="https://github.com/ankitraj1126p-developer"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
-💼 [LinkedIn](https://www.linkedin.com/in/ankit-raj-55106830a)
-
-✉️ [Email](mailto:ankitraj1126p@gmail.com)
-
-🐙 [GitHub](https://github.com/ankitraj1126p-developer)
-
-</td>
-</tr>
-</table>
+</div>
 
 <div align="center">
 
